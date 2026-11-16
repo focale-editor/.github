@@ -207,6 +207,10 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>Public downloads, releases and installation tools for Focale.</sub>
       </p>
       <p>
+        <a href="https://github.com/focale-editor/focale-web"><strong>focale-web</strong></a><br>
+        <sub>The web distribution repository of Focale.</sub>
+      </p>
+      <p>
         <a href="https://github.com/focale-editor/flatpak"><strong>flatpak</strong></a><br>
         <sub>Official Linux Flatpak distribution with desktop integration and updates.</sub>
       </p>
