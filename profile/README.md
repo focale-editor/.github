@@ -260,6 +260,10 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>Convert pictures, Photoshop files and vector artwork without uploading them.</sub>
       </p>
       <p>
+        <a href="https://github.com/focale-editor/booklet"><strong>booklet</strong></a><br>
+        <sub>Turn PDFs into printable booklets and mini-zines in your browser.</sub>
+      </p>
+      <p>
         <a href="https://github.com/focale-editor/focale-web"><strong>focale-web</strong></a><br>
         <sub>The web distribution repository of Focale.</sub>
       </p>
