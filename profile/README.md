@@ -93,12 +93,9 @@ Alongside the editor, the libraries that power its formats, color management, im
     <td width="50%" valign="top">
       <h3><code>01</code>&nbsp; Formats &amp; codecs</h3>
       <p>
-        <a href="https://github.com/focale-editor/imcodec"><strong>imcodec</strong></a><br>
-        <sub>Focused codecs for BMP, GIF, JPEG, JPEG XL, OpenEXR, PNG, QOI, TGA, TIFF and WebP.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/focale-editor/imcodec-native"><strong>imcodec-native</strong></a><br>
-        <sub>Optional AVIF, HEIF/HEIC, JPEG XL and WebP codecs backed by bundled native and WebAssembly engines.</sub>
+        <a href="https://github.com/focale-editor/imcodec"><strong>imcodec</strong></a>
+        · <a href="https://github.com/focale-editor/imcodec-native"><strong>imcodec-native</strong></a><br>
+        <sub>Pure Dart codecs for BMP, GIF, ICO, ICNS, JBIG2, JPEG, JPEG XL, OpenEXR, PNG, QOI, TGA, TIFF and WebP. Optional native and WebAssembly codecs add AVIF and HEIF/HEIC support and accelerate select formats.</sub>
       </p>
       <p>
         <a href="https://github.com/focale-editor/animcodec"><strong>animcodec</strong></a><br>
@@ -109,12 +106,17 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>A reusable Dart SDK for importing and developing camera RAW images.</sub>
       </p>
       <p>
+        <a href="https://github.com/focale-editor/photometadata"><strong>photometadata</strong></a><br>
+        <sub>Read EXIF, IPTC-IIM and XMP metadata and edit XMP without recompressing the image.</sub>
+      </p>
+      <p>
         <a href="https://github.com/focale-editor/xcfkit"><strong>xcfkit</strong></a><br>
         <sub>Read, edit and write layered GIMP XCF documents in pure Dart, retaining layers, masks, editable content and metadata.</sub>
       </p>
       <p>
-        <a href="https://github.com/focale-editor/zcodec"><strong>zcodec</strong></a><br>
-        <sub>Dependency-free DEFLATE, zlib, GZIP, Zstandard, TAR and ZIP codecs in pure Dart.</sub>
+        <a href="https://github.com/focale-editor/zcodec"><strong>zcodec</strong></a>
+        · <a href="https://github.com/focale-editor/zcodec-native"><strong>zcodec-native</strong></a><br>
+        <sub>Pure Dart codecs for DEFLATE, zlib, GZIP, BZIP2, XZ, Zstandard, TAR and ZIP, with optional native and WebAssembly acceleration for select formats.</sub>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -135,16 +137,22 @@ Alongside the editor, the libraries that power its formats, color management, im
       </p>
       <p>
         <a href="https://github.com/focale-editor/acvkit"><strong>acvkit</strong></a>
-        · <a href="https://github.com/focale-editor/adjkit"><strong>adjkit</strong></a>
-        · <a href="https://github.com/focale-editor/grdkit"><strong>grdkit</strong></a>
+        · <a href="https://github.com/focale-editor/adjkit"><strong>adjkit</strong></a><br>
+        <sub>Read and write Photoshop curves and adjustment presets, including Levels, Hue/Saturation and Channel Mixer.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/grdkit"><strong>grdkit</strong></a>
         · <a href="https://github.com/focale-editor/swatchkit"><strong>swatchkit</strong></a><br>
-        <sub>Codecs for curves, adjustment presets, gradients and Adobe color swatches.</sub>
+        <sub>Codecs for Photoshop gradients, Adobe color swatches, color tables and color books.</sub>
       </p>
       <p>
         <a href="https://github.com/focale-editor/aslkit"><strong>aslkit</strong></a>
-        · <a href="https://github.com/focale-editor/shckit"><strong>shckit</strong></a>
-        · <a href="https://github.com/focale-editor/atnkit"><strong>atnkit</strong></a><br>
-        <sub>Codecs for Photoshop layer styles, effect contours and action sets.</sub>
+        · <a href="https://github.com/focale-editor/shckit"><strong>shckit</strong></a><br>
+        <sub>Photoshop layer styles and the contours that shape shadows, glows and bevels.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/atnkit"><strong>atnkit</strong></a><br>
+        <sub>Read and write Photoshop action sets and inspect the steps in each recorded action.</sub>
       </p>
     </td>
   </tr>
@@ -165,7 +173,7 @@ Alongside the editor, the libraries that power its formats, color management, im
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><code>04</code>&nbsp; Imaging &amp; typography</h3>
+      <h3><code>04</code>&nbsp; Image processing</h3>
       <p>
         <a href="https://github.com/focale-editor/panoramerge"><strong>panoramerge</strong></a><br>
         <sub>Pure Dart panorama registration, seam finding and multiband blending for RGB and CMYK rasters.</sub>
@@ -175,18 +183,33 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>Offline frontal-face detection with image decoding and no machine-learning runtime.</sub>
       </p>
       <p>
+        <a href="https://github.com/focale-editor/graphcut"><strong>graphcut</strong></a><br>
+        <sub>A pure Dart maximum flow and minimum cut solver for separating foreground from background in images.</sub>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><code>05</code>&nbsp; Color &amp; typography</h3>
+      <p>
         <a href="https://github.com/focale-editor/chromalib"><strong>chromalib</strong></a><br>
         <sub>Fast, typed ICC color transforms for Dart, powered by Little CMS.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/lutkit"><strong>lutkit</strong></a><br>
+        <sub>Read, write and sample Adobe CUBE color lookup tables in pure Dart.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/deskfonts"><strong>deskfonts</strong></a><br>
+        <sub>List installed fonts and load individual faces by family, weight and slant on Linux, macOS and Windows.</sub>
       </p>
       <p>
         <a href="https://github.com/focale-editor/textshaperlib"><strong>textshaperlib</strong></a><br>
         <sub>Contextual OpenType text shaping and original glyph contours for Dart, powered by HarfBuzz on native and browser targets.</sub>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><code>05</code>&nbsp; Creative input &amp; platform</h3>
+      <h3><code>06</code>&nbsp; Creative input &amp; platform</h3>
       <p>
         <a href="https://github.com/focale-editor/stylet"><strong>stylet</strong></a><br>
         <sub>Cross-platform Flutter stylus input with pressure, tilt, barrel rotation, hover, buttons, double-tap and squeeze.</sub>
@@ -200,11 +223,41 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>Select a color anywhere on screen with native desktop and supported browser pickers.</sub>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><code>06</code>&nbsp; Distribution &amp; community</h3>
+      <h3><code>07</code>&nbsp; Editor widgets &amp; workflows</h3>
+      <p>
+        <a href="https://github.com/focale-editor/paneldock"><strong>paneldock</strong></a><br>
+        <sub>Dock, float and resize tabbed panels in Flutter and restore saved workspace layouts.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/canvasguides"><strong>canvasguides</strong></a><br>
+        <sub>Canvas rulers, draggable guides, grid snapping and equal spacing indicators.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/curvepad"><strong>curvepad</strong></a>
+        · <a href="https://github.com/focale-editor/gradientpad"><strong>gradientpad</strong></a><br>
+        <sub>Flutter editors for tone curves and gradients with draggable controls and precise numeric input.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/scrubfield"><strong>scrubfield</strong></a><br>
+        <sub>Numeric fields with draggable labels, arithmetic expressions and unit conversions.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/undotree"><strong>undotree</strong></a><br>
+        <sub>Branching undo and redo history that keeps alternative edits available.</sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><code>08</code>&nbsp; Distribution &amp; community</h3>
       <p>
         <a href="https://github.com/focale-editor/get-focale"><strong>get-focale</strong></a><br>
         <sub>Public downloads, releases and installation tools for Focale.</sub>
+      </p>
+      <p>
+        <a href="https://github.com/focale-editor/convert"><strong>convert</strong></a><br>
+        <sub>Convert pictures, Photoshop files and vector artwork without uploading them.</sub>
       </p>
       <p>
         <a href="https://github.com/focale-editor/focale-web"><strong>focale-web</strong></a><br>
