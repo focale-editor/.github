@@ -256,12 +256,8 @@ Alongside the editor, the libraries that power its formats, color management, im
         <sub>Public downloads, releases and installation tools for Focale.</sub>
       </p>
       <p>
-        <a href="https://github.com/focale-editor/convert"><strong>convert</strong></a><br>
-        <sub>Convert pictures, Photoshop files and vector artwork without uploading them.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/focale-editor/booklet"><strong>booklet</strong></a><br>
-        <sub>Turn PDFs into printable booklets and mini-zines in your browser.</sub>
+        <a href="https://github.com/focale-editor/tools"><strong>tools</strong></a><br>
+        <sub>Browser tools that keep your files on your device: <a href="https://convert.focale-editor.app">Focale Convert</a> changes image formats, <a href="https://compress.focale-editor.app">Focale Compress</a> reduces image file sizes and <a href="https://booklet.focale-editor.app">Focale Booklet</a> turns PDFs into printable booklets and mini-zines.</sub>
       </p>
       <p>
         <a href="https://github.com/focale-editor/focale-web"><strong>focale-web</strong></a><br>
